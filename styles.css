@@ -12,6 +12,11 @@ header p { margin:4px 0 0; color:#95a1b2; font-size:12px; }
 .donateButton { display:inline-flex; align-items:center; gap:5px; padding:7px 11px; border:1px solid #c2456a; border-radius:6px;
   background:linear-gradient(180deg,#d9507a,#9c2a4d); color:#fff4f7; font-size:13px; font-weight:600; text-decoration:none; white-space:nowrap; }
 .donateButton:hover { background:linear-gradient(180deg,#e5628a,#ad3157); border-color:#e5628a; }
+.siblingEditorLink { display:inline-flex; align-items:center; gap:5px; padding:7px 11px; border:1px solid #5b6fd6; border-radius:6px;
+  background:linear-gradient(180deg,#4a5fc4,#2f3f8f); color:#eef1ff; font-size:13px; font-weight:600; text-decoration:none; white-space:nowrap; }
+.siblingEditorLink:hover { background:linear-gradient(180deg,#5b70d6,#3a4ca3); border-color:#7d8ef0; }
+.siblingEditorLink:focus-visible { outline:2px solid #a9b8ff; outline-offset:2px; }
+.visuallyHidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
 .donateButton:focus-visible { outline:2px solid #ffb3c9; outline-offset:2px; }
 button, input, select {
   background:#222a35; color:#e9edf4; border:1px solid #3d4859; border-radius:6px; padding:7px 9px;
